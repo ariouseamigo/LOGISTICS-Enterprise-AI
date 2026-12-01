@@ -1,13 +1,3 @@
-# Logistics Enterprise AI
-
-conda create -n Logistics python=3.12 -y
-
-conda activate Logistics 
-
-pip install -r requirements.txt 
-
-
-
 <div align="center">
 
 # Logistics Enterprise AI
@@ -432,3 +422,4 @@ Issues and pull requests are welcome where enabled. For substantial changes, des
 **Logistics Enterprise AI** — Practical enterprise RAG engineering, from local development to AWS CI/CD.
 
 </div>
+
